@@ -26,6 +26,44 @@
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="59%" valign="middle">
+
+### [LAN Chat](https://github.com/89089146800sami-ui/LAN_Chat)
+
+Локальный чат для Windows и Android с автоматическим обнаружением устройств. Обмен текстовыми сообщениями и файлами в одной сети без регистрации и внешнего сервера.
+
+[![Версия](https://img.shields.io/github/v/release/89089146800sami-ui/LAN_Chat?label=Windows%20x64&color=c4b0ff&labelColor=1a2a32)](https://github.com/89089146800sami-ui/LAN_Chat/releases/latest)
+
+<a href="https://github.com/89089146800sami-ui/LAN_Chat/releases/latest/download/Release.zip"><img src="assets/windows.svg" width="214" alt="Скачать LAN Chat для Windows x64"></a>
+
+</td>
+<td width="41%" align="center">
+<a href="https://github.com/89089146800sami-ui/LAN_Chat"><img src="https://raw.githubusercontent.com/89089146800sami-ui/LAN_Chat/main/docs/banner.png" alt="LAN Chat — сообщения и файлы в локальной сети" width="100%"></a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="59%" valign="middle">
+
+### [Фото в PDF](https://github.com/89089146800sami-ui/images-to-pdf)
+
+Android-приложение для создания PDF из фотографий. Выбирайте изображения, меняйте порядок страниц и сохраняйте готовый документ на устройстве.
+
+[![Версия](https://img.shields.io/github/v/release/89089146800sami-ui/images-to-pdf?label=Android&color=a8beff&labelColor=1a2a32)](https://github.com/89089146800sami-ui/images-to-pdf/releases/latest)
+
+<a href="https://github.com/89089146800sami-ui/images-to-pdf/releases/latest/download/app-release.apk"><img src="https://img.shields.io/badge/Скачать_APK-A8BEFF?style=for-the-badge&amp;logo=android&amp;logoColor=17243b&amp;labelColor=a8beff" height="40" alt="Скачать Фото в PDF для Android"></a>
+
+</td>
+<td width="41%" align="center">
+<a href="https://github.com/89089146800sami-ui/images-to-pdf"><img src="https://raw.githubusercontent.com/89089146800sami-ui/images-to-pdf/main/docs/banner.png" alt="Фото в PDF — из изображений в документ" width="100%"></a>
+</td>
+</tr>
+</table>
+
 ### <img src="https://raw.githubusercontent.com/89089146800sami-ui/89089146800sami-ui/output/activity.svg" width="100%" alt="">
 
 <p align="center">
