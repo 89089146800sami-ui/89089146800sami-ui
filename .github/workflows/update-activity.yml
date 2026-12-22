@@ -1,0 +1,39 @@
+name: Update Activity Graph
+
+on:
+  schedule:
+    - cron: '0 0 * * *'      # каждый день в 00:00 UTC
+  workflow_dispatch:          # ручной запуск из вкладки Actions
+
+permissions:
+  contents: write             # нужно для пуша в ветку output
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Generate SVG
+        run: python scripts/generate_activity.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_ACTOR: ${{ github.actor }}
+
+      - name: Deploy to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./output
+          publish_branch: output
+          force_orphan: true    # каждый раз создаёт «чистую» ветку output
