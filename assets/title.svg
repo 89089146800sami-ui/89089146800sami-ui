@@ -20,5 +20,5 @@
 <use xlink:href="#line" transform="translate(840 0) scale(-1 1)"/>
 </g>
 <text x="420" y="46" text-anchor="middle" fill="url(#gold)" font-size="36" letter-spacing="1.5" font-family="Georgia,serif">iTransact Ltd</text>
-<text class="caption" text-anchor="middle" x="420" y="81" font-family="Segoe UI,Arial,sans-serif" font-size="20" letter-spacing=".8" fill="#f3eadc">Приложения для Windows   ·   Разработка игр</text>
+<text class="caption" text-anchor="middle" x="420" y="81" font-family="Segoe UI,Arial,sans-serif" font-size="20" letter-spacing=".8" fill="#f3eadc">Приложения на Windows и Android</text>
 </svg>
