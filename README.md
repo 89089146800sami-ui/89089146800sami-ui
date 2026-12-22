@@ -28,7 +28,7 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/89089146800sami-ui/89089146800sami-ui/output/activity.svg?v=2" width="100%" alt="Публичная активность GitHub за последний год">
-  <br><sub>Публичная активность GitHub за последний год (обновляется автоматически)</sub>
+  <br><sub>Активность</sub>
 </p>
 
 <p align="center">
