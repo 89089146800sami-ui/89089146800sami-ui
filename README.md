@@ -27,7 +27,7 @@
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/89089146800sami-ui/89089146800sami-ui/output/activity.svg?v=2" width="100%" alt="Публичная активность GitHub за последний год">
+  <img src="https://raw.githubusercontent.com/89089146800sami-ui/89089146800sami-ui/output/activity.svg?v=2" width="100%" alt="Публичная активность GitHub за последний год"> [Marea](https://github.com/89089146800sami-ui/Marea)
   <br><sub>Активность</sub>
 </p>
 
