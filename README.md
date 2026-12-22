@@ -27,8 +27,8 @@
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/89089146800sami-ui/89089146800sami-ui/calendar/activity.svg" width="100%" alt="Публичная активность GitHub за год по состоянию на 22 декабря 2026 года">
-  <br><sub>Публичная активность на 22 декабря 2026 года</sub>
+  <img src="https://raw.githubusercontent.com/89089146800sami-ui/89089146800sami-ui/output/activity.svg" width="100%" alt="Публичная активность GitHub за последний год">
+  <br><sub>Публичная активность GitHub за последний год (обновляется автоматически)</sub>
 </p>
 
 <p align="center">
