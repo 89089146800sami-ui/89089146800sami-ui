@@ -1,0 +1,24 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="840" height="103" viewBox="0 0 840 103">
+<title>iTransact Ltd · Приложения для Windows и разработка игр</title>
+<defs>
+<linearGradient id="gold"><stop stop-color="#df9c50"/><stop offset=".45" stop-color="#ffdda2"/><stop offset="1" stop-color="#fbb55a"/></linearGradient>
+<linearGradient id="ray"><stop stop-color="#f4b65d" stop-opacity="0"/><stop offset="1" stop-color="#f4b65d"/></linearGradient>
+<path id="rayStar" d="M0-10 2-2 9 0 2 2 0 10 -2 2 -9 0 -2 -2Z" fill="#ffbf64"/>
+</defs>
+<style>
+@keyframes breathing {0%,100% {opacity:.55}50% {opacity:1}}
+@keyframes arrive {from {opacity:0;transform:translateY(7px)} to {opacity:1;transform:translateY(0)}}
+@keyframes glint {0%,34% {transform:translateX(-1px);opacity:0}50%{opacity:1}72%,100% {transform:translateX(139px);opacity:0}}
+.spark {animation:glint 6s ease infinite}
+.stars {animation:breathing 3.5s ease infinite}
+.caption {animation:arrive 1.2s ease-out both}
+@media (prefers-reduced-motion:reduce) { .stars,.caption,.spark {animation:none} }
+</style>
+<rect width="840" height="103" rx="8" fill="#11161b"/>
+<g transform="translate(0 36)">
+<g id="line"><path stroke="url(#ray)" d="M114 0H283"/><circle class="spark" cx="139" r="2" fill="#ffe1a0"/><use xlink:href="#rayStar" class="stars" x="293"/></g>
+<use xlink:href="#line" transform="translate(840 0) scale(-1 1)"/>
+</g>
+<text x="420" y="46" text-anchor="middle" fill="url(#gold)" font-size="36" letter-spacing="1.5" font-family="Georgia,serif">iTransact Ltd</text>
+<text class="caption" text-anchor="middle" x="420" y="81" font-family="Segoe UI,Arial,sans-serif" font-size="20" letter-spacing=".8" fill="#f3eadc">Приложения для Windows   ·   Разработка игр</text>
+</svg>
