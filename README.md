@@ -26,7 +26,7 @@
 </tr>
 </table>
 
-### <img src="https://raw.githubusercontent.com/89089146800sami-ui/89089146800sami-ui/output/activity.svg" width="100%" alt=""> [Marea](https://github.com/89089146800sami-ui/Marea)
+### <img src="https://raw.githubusercontent.com/89089146800sami-ui/89089146800sami-ui/output/activity.svg" width="100%" alt="">
 
 <p align="center">
   <a href="https://t.me/mangozif"><img src="assets/telegram.svg" alt="Telegram @mangozif" width="157"></a>
