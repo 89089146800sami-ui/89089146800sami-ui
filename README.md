@@ -36,5 +36,3 @@
   &nbsp;
   <a href="https://discord.com/channels/@me" title="Добавить в друзья по имени itransactltd"><img src="assets/discord.svg" width="159" alt="Discord itransactltd"></a>
 </p>
-
-<p align="center"><sub>Кадр из игры <a href="https://www.thedarkmod.com/media/">The Dark Mod</a> · The Dark Mod Team</sub></p>
