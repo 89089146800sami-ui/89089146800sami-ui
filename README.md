@@ -24,9 +24,6 @@
 <a href="https://github.com/89089146800sami-ui/Marea"><img src="https://raw.githubusercontent.com/89089146800sami-ui/Marea/main/images/menu.png" alt="Главное меню Marea" width="100%"></a>
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td width="59%" valign="middle">
 
@@ -40,12 +37,9 @@
 
 </td>
 <td width="41%" align="center">
-<a href="https://github.com/89089146800sami-ui/LAN_Chat"><img src="https://raw.githubusercontent.com/89089146800sami-ui/LAN_Chat/main/docs/banner.png" alt="LAN Chat — сообщения и файлы в локальной сети" width="100%"></a>
+<a href="https://github.com/89089146800sami-ui/LAN_Chat"><img src="assets/lan-card.png" alt="LAN Chat — сообщения и файлы в локальной сети" width="100%"></a>
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td width="59%" valign="middle">
 
@@ -55,11 +49,11 @@ Android-приложение для создания PDF из фотографи
 
 [![Версия](https://img.shields.io/github/v/release/89089146800sami-ui/images-to-pdf?label=Android&color=a8beff&labelColor=1a2a32)](https://github.com/89089146800sami-ui/images-to-pdf/releases/latest)
 
-<a href="https://github.com/89089146800sami-ui/images-to-pdf/releases/latest/download/app-release.apk"><img src="https://img.shields.io/badge/Скачать_APK-A8BEFF?style=for-the-badge&amp;logo=android&amp;logoColor=17243b&amp;labelColor=a8beff" height="40" alt="Скачать Фото в PDF для Android"></a>
+<a href="https://github.com/89089146800sami-ui/images-to-pdf/releases/latest/download/app-release.apk"><img src="assets/android.svg" width="214" alt="Скачать Фото в PDF для Android"></a>
 
 </td>
 <td width="41%" align="center">
-<a href="https://github.com/89089146800sami-ui/images-to-pdf"><img src="https://raw.githubusercontent.com/89089146800sami-ui/images-to-pdf/main/docs/banner.png" alt="Фото в PDF — из изображений в документ" width="100%"></a>
+<a href="https://github.com/89089146800sami-ui/images-to-pdf"><img src="assets/pdf-card.png" alt="Фото в PDF — из изображений в документ" width="100%"></a>
 </td>
 </tr>
 </table>
