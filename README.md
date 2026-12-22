@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cpp,cs,py,unreal,godot,visualstudio,git&amp;theme=dark" alt="C++, C#, Python, Unreal Engine, Godot, Visual Studio, Git" width="316"></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cpp,cs,py,visualstudio,git&amp;theme=dark" alt="C++, C#, Python, Visual Studio, Git" width="316"></a>
 </p>
 
 <table>
