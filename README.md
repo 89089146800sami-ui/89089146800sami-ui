@@ -1,5 +1,4 @@
 <p align="center">
-  <a href="https://www.thedarkmod.com/media/"><img src="https://www.thedarkmod.com/wp-content/gallery/screenshots/unknown.png" width="100%" alt="Ночная крепость из The Dark Mod, вид сквозь каменную арку"></a>
   <img src="assets/title.svg" width="100%" alt="iTransact Ltd · Приложения для Windows и разработка игр">
 </p>
 
@@ -13,7 +12,7 @@
 
 ### <img src="https://raw.githubusercontent.com/89089146800sami-ui/Marea/main/images/marea.png" width="27" align="absmiddle" alt=""> [Marea](https://github.com/89089146800sami-ui/Marea)
 
-Делаю рабочий стол для Windows с видеообоями, доком и виджетами. Для каждого монитора можно выбрать своё видео, а для каждой из шести страниц — своё расположение окон.
+Рабочий стол для Windows с видеообоями (обратная совместимость с wallpaper), доком и виджетами. Для каждого монитора можно выбрать своё видео, а для каждой из шести страниц — своё рабочее пространство.
 
 [![Версия](https://img.shields.io/github/v/release/89089146800sami-ui/Marea?label=Windows%20x64&color=79e3cc&labelColor=1a2a32)](https://github.com/89089146800sami-ui/Marea/releases/latest)
 [![Скачивания](https://img.shields.io/github/downloads/89089146800sami-ui/Marea/total?label=скачиваний&color=f2bd72&labelColor=1a2a32)](https://github.com/89089146800sami-ui/Marea/releases)
