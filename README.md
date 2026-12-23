@@ -27,6 +27,23 @@
 <tr>
 <td width="59%" valign="middle">
 
+### <img src="https://autoservice-app.ru/icon-192.png" width="27" align="absmiddle" alt=""> [AutoService](https://github.com/89089146800sami-ui/AutoService)
+
+Календарь записей автосервиса с облачным складом, отчётами в Excel и синхронизацией с Google Calendar. Работает на Windows, Android и iOS.
+
+[![Windows x64](https://img.shields.io/badge/Windows%20x64-0.7.1-79e3cc?labelColor=1a2a32)](https://github.com/89089146800sami-ui/AutoService/releases)
+[![PWA](https://img.shields.io/badge/Мобильная%20версия-PWA-9ac7c4?labelColor=1a2a32)](https://autoservice-app.ru)
+
+<a href="https://github.com/89089146800sami-ui/AutoService/releases"><img src="assets/windows.svg" width="214" alt="Релизы AutoService для Windows x64"></a>
+
+</td>
+<td width="41%" align="center">
+<a href="https://github.com/89089146800sami-ui/AutoService"><img src="https://raw.githubusercontent.com/89089146800sami-ui/AutoService/main/images/calendar-preview.svg" alt="AutoService — иллюстрация календаря" width="100%"></a>
+</td>
+</tr>
+<tr>
+<td width="59%" valign="middle">
+
 ### [LAN Chat](https://github.com/89089146800sami-ui/LAN_Chat)
 
 Локальный чат для Windows и Android с автоматическим обнаружением устройств. Обмен текстовыми сообщениями и файлами в одной сети без регистрации и внешнего сервера.
