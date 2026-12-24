@@ -31,7 +31,7 @@
 
 Календарь записей автосервиса с облачным складом, отчётами в Excel и синхронизацией с Google Calendar. Работает на Windows, Android и iOS.
 
-[![Версия](https://img.shields.io/github/v/release/89089146800sami-ui/AutoService?label=Windows%20x64&color=79e3cc&labelColor=1a2a32)](https://github.com/89089146800sami-ui/AutoService/releases/latest)
+[![Версия](https://img.shields.io/github/v/release/89089146800sami-ui/AutoService?label=Windows%20x64&color=79e3cc&labelColor=1a2a32&cacheSeconds=60)](https://github.com/89089146800sami-ui/AutoService/releases/latest)
 [![PWA](https://img.shields.io/badge/Мобильная%20версия-PWA-9ac7c4?labelColor=1a2a32)](https://autoservice-app.ru)
 
 <a href="https://github.com/89089146800sami-ui/AutoService/releases"><img src="assets/windows.svg" width="214" alt="Релизы AutoService для Windows x64"></a>
