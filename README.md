@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/title.svg" width="100%" alt="iTransact Ltd · Приложения на Windows и Android">
+  <img src="assets/title.svg" width="100%" alt="iTransact Ltd · Приложения - Сайты - Боты - Парсинг">
 </p>
 
 <p align="center">
